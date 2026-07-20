@@ -8,21 +8,22 @@ contributions keep it that way.
 1. **Zero dependencies.** Python 3.8+ stdlib only; no external packages.
    The validator and reader profiles must both work from a plain terminal and
    in Claude Code as a plugin.
-2. **Style-only, always.** Every reader profile affects only style
-   (tone, pace, detail, structure) — never substance, never logic. If you
-   change behavior, you've crossed the line.
-3. **Honest about the evidence.** Each profile is built on published research 
-   for its stated reader need — ADHD, dyslexia, low literacy, ESL, or low working 
-   memory. `references/evidence.md` documents what the research does and does not 
+2. **Style-only, always.** Every reader profile affects only presentation
+   (sentence length, vocabulary, structure, chunking, emphasis) — never
+   facts, findings, or completeness. If you change behavior, you've crossed
+   the line.
+3. **Honest about the evidence.** Each profile is built on published research
+   for its stated reader need — ADHD, dyslexia, low literacy, ESL, or low working
+   memory. `references/evidence.md` documents what the research does and does not
    support, with full citations. Keep it updated when you revise reader profiles.
 4. **Everything lives in markdown.** All functionality is pure markdown in
    `skills/reader-style/SKILL.md` and `references/`; there is no runtime code.
    The validator (`validate.py`) only checks structural integrity.
 5. **Precedence is strict — two separate orderings.** Signal precedence:
-   explicit current request → stored profile preferences → observed reading 
-   patterns → profile defaults. File precedence: a project-level `.reader-style.json`
-   replaces the global `~/.reader-style.json` entirely (no merging). If you
-   change either, update tests and docs.
+   explicit current request → stored prefs → profiles → universal core.
+   File precedence: a project-level `.reader-style.json` replaces the
+   global `~/.reader-style.json` entirely (no merging). If you change
+   either, update tests and docs.
 
 ## Dev loop
 
