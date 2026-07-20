@@ -135,6 +135,12 @@ Sheang, K. C., & Saggion, H. (2023). *The fewer splits are better:
 Deconstructing readability in sentence splitting.* arXiv.
 https://arxiv.org/abs/2302.00937
 
+Shoemaker, S. J., Wolf, M. S., & Brach, C. (2014). Development of the
+Patient Education Materials Assessment Tool (PEMAT): A new measure of
+understandability and actionability for print and audiovisual patient
+information. *Patient Education and Counseling, 96*(3), 395–403.
+https://doi.org/10.1016/j.pec.2014.05.027
+
 Stern, P., & Shalev, L. (2013). The role of sustained attention and
 display medium in reading comprehension among adolescents with ADHD and
 without it. *Research in Developmental Disabilities, 34*(1), 431–439.

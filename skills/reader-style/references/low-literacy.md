@@ -10,8 +10,9 @@
 Research Lab analysis of PIAAC data). HHS and NIH recommend
 fifth-to-sixth-grade materials. Instructional graphics improved
 comprehension among poor readers (Davis et al. 2002, as cited in CDC
-health-literacy guidance). The CDC Clear Communication Index and AHRQ
-PEMAT are the assessment standards this profile draws on.
+health-literacy guidance). The CDC Clear Communication Index and the
+AHRQ Patient Education Materials Assessment Tool (PEMAT) are the
+assessment standards this profile draws on.
 
 ## Writing guidance
 
