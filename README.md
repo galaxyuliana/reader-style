@@ -27,8 +27,8 @@ The same build-failure explanation, two ways:
 > introduced in your most recent manifest revision; regenerating the
 > lockfile after pinning the offending package should remediate the issue."
 
-> **reader-style (`adhd` + `esl`):** "**Your lockfile is out of date.
-> Regenerate it and the build passes.**
+> **reader-style (`adhd` + `esl`):** "Your lockfile is **out of date**.
+> **Regenerate it** and the build passes.
 >
 > What happened, step by step:
 > 1. You updated `package.json`. It now asks for version 2 of a package.

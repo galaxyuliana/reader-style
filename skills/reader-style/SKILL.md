@@ -40,7 +40,8 @@ Read `./.reader-style.json` (project root; wins entirely if present), else
   Unknown keys: ignore silently. A pref beats whatever any profile would
   set for the same knob.
 - **Malformed JSON:** say so plainly, ignore the file, offer to rewrite it.
-- **Set:** write the config, confirm in one transparent line (active
+- **Set:** write `~/.reader-style.json` (or `./.reader-style.json` if the
+  user asks for project scope), confirm in one transparent line (active
   profiles/prefs, what changes in a few words, how to turn it off). Then
   **offer — never do silently** — to append this line to
   `~/.claude/CLAUDE.md` (or AGENTS.md for other agents) so styling applies
@@ -138,7 +139,8 @@ conventions, never the reader's profile.
 
 For long-form or feedback-heavy responses, load the active profiles'
 reference files (e.g. [references/adhd.md](references/adhd.md)) — and only
-those. Quick factual answers run on the tables above. If the user asks
-whether this is evidence-based, read and summarize
+those, plus [references/conflicts.md](references/conflicts.md) when more
+than one profile is active. Quick factual answers run on the tables
+above. If the user asks whether this is evidence-based, read and summarize
 [references/evidence.md](references/evidence.md) honestly, including where
 the evidence is thin.
