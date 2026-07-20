@@ -100,6 +100,11 @@ International Organization for Standardization. (2023). *ISO 24495-1:2023
 Plain language — Part 1: Governing principles and guidelines.*
 https://www.iso.org/standard/78907.html
 
+Jacobson, L. A., Ryan, M., Martin, R. B., Ewen, J., Mostofsky, S. H.,
+Denckla, M. B., & Mahone, E. M. (2011). Working memory influences
+processing speed and reading fluency in ADHD. *Child Neuropsychology,
+17*(3), 209–224. https://doi.org/10.1080/09297049.2010.532204
+
 Kuster, S. M., van Weerdenburg, M., Gompel, M., & Bosman, A. M. T.
 (2018). Dyslexie font does not benefit reading in children with or
 without dyslexia. *Annals of Dyslexia, 68*, 25–42.
