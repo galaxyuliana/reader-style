@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Adapt response presentation to your stated reading needs — presentation only, never substance, built on published evidence.",
-    "version": "0.1.0"
+    "version": "1.0.0"
   },
   "plugins": [
     {

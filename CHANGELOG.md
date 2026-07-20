@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0 — 2026-07-20
+## 1.0.0 — 2026-07-20
 
-Development version (unreleased).
+Initial release.
 
 - Three-layer presentation engine: universal easy-read core, five composable
   evidence-based profiles (adhd, dyslexia, low-literacy, esl,
