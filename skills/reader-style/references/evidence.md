@@ -135,6 +135,10 @@ display medium in reading comprehension among adolescents with ADHD and
 without it. *Research in Developmental Disabilities, 34*(1), 431–439.
 https://doi.org/10.1016/j.ridd.2012.08.021
 
+Sweller, J. (1988). Cognitive load during problem solving: Effects on
+learning. *Cognitive Science, 12*(2), 257–285.
+https://doi.org/10.1207/s15516709cog1202_4
+
 Szpunar, K. K., Khan, N. Y., & Schacter, D. L. (2013). Interpolated
 memory tests reduce mind wandering and improve learning of online
 lectures. *PNAS, 110*(16), 6313–6317.
