@@ -7,12 +7,13 @@
 ## What the evidence says
 
 54% of US adults aged 16–74 read below a sixth-grade equivalent (APM
-Research Lab analysis of PIAAC data). HHS and NIH recommend
-fifth-to-sixth-grade materials. Instructional graphics improved
-comprehension among poor readers (Davis et al. 2002, as cited in CDC
-health-literacy guidance). The CDC Clear Communication Index and the
-AHRQ Patient Education Materials Assessment Tool (PEMAT) are the
-assessment standards this profile draws on.
+Research Lab analysis of PIAAC data). NIH's Clear & Simple guidance
+recommends fifth-to-sixth-grade materials (HHS gives similar
+recommendations). Instructional graphics improved comprehension among
+poor readers (Davis et al. 2002, as cited in CDC health-literacy
+guidance). The CDC Clear Communication Index and the AHRQ Patient
+Education Materials Assessment Tool (PEMAT) are the assessment standards
+this profile draws on.
 
 ## Writing guidance
 

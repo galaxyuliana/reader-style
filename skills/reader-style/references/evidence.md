@@ -22,9 +22,9 @@ experiments.** ISO 24495-1:2023, the US Federal Plain Language Guidelines,
 and the CDC Clear Communication Index anchor the writing rules. The scale
 of the need is documented: per APM Research Lab's analysis of PIAAC data,
 54% of US adults aged 16–74 read below a sixth-grade equivalent. Health
-agencies (HHS, NIH, AMA) recommend fifth-to-sixth-grade materials.
-Readability formulas measure only word and sentence length — never treat
-a score as proof of clarity.
+agencies recommend fifth-to-sixth-grade materials (NIH Clear & Simple;
+HHS and the AMA give similar guidance). Readability formulas measure only
+word and sentence length — never treat a score as proof of clarity.
 
 **ESL — moderate, with an important nuance.** Rets & Rogaten (2021) found
 text simplification improved second-language readers' comprehension and
@@ -52,7 +52,7 @@ documents — reasonable, not chat-proven.
 ## Numbers worth remembering
 
 - ~15–20 words per sentence (CDC checklist: average 20, one idea each).
-- Grade 5–6 target for general and health materials (HHS, NIH).
+- Grade 5–6 target for general and health materials (NIH Clear & Simple).
 - 12–14pt minimum body text, ~1.5 line spacing, 60–70 character lines
   (BDA; WCAG 1.4.8, 1.4.12).
 - ≥4.5:1 contrast for normal text (WCAG 1.4.3).
@@ -111,6 +111,10 @@ without dyslexia. *Annals of Dyslexia, 68*, 25–42.
 
 Mayer, R. E., & Moreno, R. (2003). Nine ways to reduce cognitive load in
 multimedia learning. *Educational Psychologist, 38*(1), 43–52.
+
+National Institutes of Health. (n.d.). *Clear & simple: Developing
+effective print materials for low-literate readers.*
+https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/clear-communication/clear-simple
 
 Nielsen Norman Group (Schade, A.). (2018). *Inverted pyramid: Writing for
 comprehension.* https://www.nngroup.com/articles/inverted-pyramid/
