@@ -1,0 +1,17 @@
+{
+  "name": "reader-style",
+  "owner": {
+    "name": "galaxyuliana"
+  },
+  "metadata": {
+    "description": "Adapt response presentation to your stated reading needs — presentation only, never substance, built on published evidence.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "reader-style",
+      "source": "./",
+      "description": "Universal easy-read core plus five composable evidence-based profiles (adhd, dyslexia, low-literacy, esl, working-memory). Stated preference only — it never guesses, never drops content, and switches off the moment you ask."
+    }
+  ]
+}
